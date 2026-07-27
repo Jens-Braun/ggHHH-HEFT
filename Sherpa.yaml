@@ -1,0 +1,41 @@
+EVENTS: 10000
+BEAMS: 2212
+BEAM_ENERGIES: 6500
+
+MI_HANDLER: None
+FRAGMENTATION: None
+
+EW_SCHEME: alphamZ
+WIDTH_SCHEME: Fixed
+
+ME_GENERATORS:
+  - Amegic
+
+PARTICLE_DATA:
+  25:
+    Stable: 1
+
+GOSAM:
+  IRregularisation: CDR
+  BornType: LoopInduced
+  AutoSetParameters: False
+  Settings:
+    model: "FeynRules, ../../ggHHH_HEFT_UFO"
+    filter.particles: U:0,D:0,S:0,C:0,B:0
+    filter.lo: "lambda d: d.order('NP') == 1"
+    filter.nlo: "lambda d: d.order('NP') == 0"
+    order_names: QCD,NP,QL
+    enable_truncation_orders: "True"
+    use_vertex_labels: "True"
+    loop_suppressed_Born: "True"
+  Parameters:
+    EFTcount: 12
+
+
+PROCESSES:
+- 21 21 -> 25 25 25:
+    ME_Generator: Amegic
+    Order: {QCD: 2, EW: 3}
+    Enable_MHV: 12
+    Loop_Generator: GoSam
+    Integrator: Rambo

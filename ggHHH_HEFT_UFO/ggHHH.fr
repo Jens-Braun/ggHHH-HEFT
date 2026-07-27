@@ -26,7 +26,6 @@ M$Information = {
 (* ***** NLO Variables ****** *)
 (******************************)
 
-FR$LoopSwitches = {{Gf, MW}};
 FR$RmDblExt = { ymb -> MB, ymc -> MC, ymdo -> MD, yme -> Me, 
    ymm -> MMU, yms -> MS, ymt -> MT, ymtau -> MTA, ymup -> MU};
 
@@ -147,7 +146,7 @@ M$ClassesDescription = {
   V[3] == {
     ClassName        -> W,
     SelfConjugate    -> False,
-    Mass             -> {MW, Internal},
+    Mass             -> {MW, 80.3625},
     Width            -> {WW, 2.085},
     ParticleName     -> "W+",
     AntiParticleName -> "W-",
@@ -454,15 +453,6 @@ M$Parameters = {
     InteractionOrder -> {QED,-2},
     Description      -> "Inverse of the EW coupling constant at the Z pole"
   },
-  Gf == {
-    ParameterType    -> External,
-    BlockName        -> SMINPUTS,
-    OrderBlock       -> 2,
-    Value            -> 1.16637*^-5, 
-    InteractionOrder -> {QED,2},
-    TeX              -> Subscript[G,f],
-    Description      -> "Fermi constant"
-  },
   aS    == { 
     ParameterType    -> External,
     BlockName        -> SMINPUTS,
@@ -485,12 +475,6 @@ M$Parameters = {
     InteractionOrder -> {QED,2},
     TeX              -> Subscript[\[Alpha], EW],
     Description      -> "Electroweak coupling contant"
-  },
-  MW == { 
-    ParameterType -> Internal, 
-    Value         -> Sqrt[MZ^2/2+Sqrt[MZ^4/4-Pi/Sqrt[2]*aEW/Gf*MZ^2]], 
-    TeX           -> Subscript[M,W], 
-    Description   -> "W mass"
   },
   sw2 == { 
     ParameterType -> Internal, 

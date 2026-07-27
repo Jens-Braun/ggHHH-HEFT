@@ -1,0 +1,6 @@
+(
+GPATH=/home/jens/.local/bin
+GOSAM=gosam.py
+$GPATH/$GOSAM --olp --ignore-unknown --force --ignore-empty-subprocess --destination=. SherpaGoSam.olp
+meson setup build && meson compile -C build
+)

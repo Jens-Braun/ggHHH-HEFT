@@ -1,0 +1,73 @@
+*Abbreviations for diagram d1_0h0l1. Generated on Mon Jul 27 16:13:29 2026
+
+#####Abbreviations
+
+    abb1(1)=csqrt(mdlMT^2 - i_*mdlMT*mdlWT);
+    abb1(2)=1/( - mdlMH^2 + es34 + i_*mdlMH*mdlWH);
+    abb1(3)=1/( - mdlMH^2 + es45 + i_*mdlMH*mdlWH);
+    abb1(4)=1/( - mdlMH^2 + es12 + i_*mdlMH*mdlWH);
+    abb1(5)=1/(2*mdlMH^2 - es34 - es45 + es12 + i_*mdlMH*mdlWH);
+   abb1(6)=i_*mdlGC45;
+   abb1(7)=abb1(4)*mdlGC43;
+   abb1(8)=abb1(7)*mdlGC29;
+   abb1(6)=abb1(6) - abb1(8);
+   abb1(8)=abb1(5) + abb1(2) + abb1(3);
+   abb1(6)=mdlGC29*abb1(6)*abb1(8);
+   abb1(7)=mdlGC25*abb1(7)*i_;
+   abb1(6)=abb1(6) + abb1(7) + mdlGC44;
+   abb1(7)= - abb1(6)*spbe2e1*spae1e2;
+   abb1(8)=abb1(1)*c1*mdlGC7^2;
+   abb1(9)=abb1(7)*abb1(8);
+   abb1(10)=spbe2k1*spae1k1;
+   abb1(11)=spae2k2*spbk2e1;
+   abb1(12)=abb1(10)*abb1(11);
+   abb1(13)=spak1e2*spbk1e1;
+   abb1(14)=spbk2e2*spae1k2;
+   abb1(15)=abb1(13)*abb1(14);
+   abb1(12)=abb1(12) + abb1(15);
+   abb1(12)=abb1(12)*abb1(6);
+   abb1(7)=2*abb1(7);
+   abb1(7)=abb1(1)^2*abb1(7);
+   abb1(7)=abb1(7) + abb1(12);
+   abb1(7)=abb1(7)*abb1(8);
+   abb1(12)=2*abb1(9);
+   abb1(10)= - abb1(14) + 3*abb1(10);
+   abb1(10)=abb1(8)*abb1(10)*abb1(6);
+   abb1(11)= - abb1(11) + 3*abb1(13);
+   abb1(11)=abb1(8)*abb1(11)*abb1(6);
+   abb1(13)= - 4*abb1(6)*abb1(8);
+   abb1(14)=spbe2e1*abb1(6);
+   abb1(15)=abb1(8)*spae2k2*abb1(14);
+   abb1(6)=spae1e2*abb1(6);
+   abb1(16)=abb1(8)*spbk2e2*abb1(6);
+   abb1(14)= - abb1(8)*spak1e2*abb1(14);
+   abb1(6)= - abb1(8)*spbe2k1*abb1(6);
+
+#####R2
+
+R2d1 = abb1(9);
+
+#####Diagram
+
+    acc1(1)=abb1(6);
+    acc1(2)=abb1(7);
+    acc1(3)=abb1(10);
+    acc1(4)=abb1(11);
+    acc1(5)=abb1(12);
+    acc1(6)=abb1(13);
+    acc1(7)=abb1(14);
+    acc1(8)=abb1(15);
+    acc1(9)=abb1(16);
+   acc1(10)=acc1(6)*Qspvae2e1;
+   acc1(10)=acc1(10) + acc1(4);
+   acc1(10)=Qspvae1e2*acc1(10);
+   acc1(11)=acc1(3)*Qspvae2e1;
+   acc1(12)=Qspvae1k2*acc1(8);
+   acc1(13)=Qspvak2e1*acc1(9);
+   acc1(14)=Qspvae1k1*acc1(7);
+   acc1(15)=Qspvak1e1*acc1(1);
+   acc1(16)=QspQ*acc1(5);
+
+brack = acc1(2) + acc1(10) + acc1(11) + acc1(12) + acc1(13) + acc1(14) + 
+      acc1(15) + acc1(16);
+

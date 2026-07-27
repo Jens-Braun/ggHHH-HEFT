@@ -1,0 +1,137 @@
+
+
+mdlZERO = mdlfloat1;
+
+mdlaEW = 1/mdlaEWM1;
+
+mdlsw2 = 1-mdlMW^2/mdlMZ^2;
+
+mdlG = 2*sqrt(mdlaS)*sqrt(pi);
+
+mdlye = 0;
+
+mdlym = 0;
+
+mdlytau = 0;
+
+mdlyup = 0;
+
+mdlyc = 0;
+
+mdlydo = 0;
+
+mdlys = 0;
+
+mdlyb = 0;
+
+mdlcw = sqrt(1-mdlsw2);
+
+mdlsw = sqrt(mdlsw2);
+
+mdlee = 2*sqrt(mdlaEW)*sqrt(pi);
+
+mdlg1 = mdlee/mdlcw;
+
+mdlgw = mdlee/mdlsw;
+
+mdlvev = 2*mdlMW*mdlsw/mdlee;
+
+mdllam = mdlMH^2/(mdlfloat2*mdlvev^2);
+
+mdlyt = mdlymt*sqrt(2)/mdlvev;
+
+mdlmuH = sqrt(mdllam*mdlvev^2);
+
+Nfrat = if(Nfgen,Nf/Nfgen,1);
+
+mdlGC1 = (-mdlfloat3)*(mdlee*i_);
+
+mdlGC2 = 2*mdlee*i_/mdlfloat4;
+
+mdlGC3 = (-mdlee)*i_;
+
+mdlGC4 = mdlee*i_;
+
+mdlGC5 = mdlee^2*i_;
+
+mdlGC6 = -mdlG;
+
+mdlGC7 = i_*mdlG;
+
+mdlGC8 = i_*mdlG^2;
+
+mdlGC9 = (-mdlee^2)*i_/mdlsw^2;
+
+mdlGC10 = mdlcw^2*mdlee^2*i_/mdlsw^2;
+
+mdlGC11 = mdlee*i_/(mdlsw*sqrt(2));
+
+mdlGC12 = (-mdlcw)*mdlee*i_/mdlsw;
+
+mdlGC13 = mdlcw*mdlee*i_/mdlsw;
+
+mdlGC14 = (-2)*mdlcw*mdlee^2*i_/mdlsw;
+
+mdlGC15 = mdlee*i_*mdlsw/(mdlfloat4*mdlcw);
+
+mdlGC16 = (-2)*mdlee*i_*mdlsw/(mdlfloat4*mdlcw);
+
+mdlGC17 = mdlee*i_*mdlsw/mdlcw;
+
+mdlGC18 = (-mdlfloat5)*(mdlcw*mdlee*i_)/mdlsw-mdlee*i_*mdlsw/(mdlfloat6*mdlcw);
+
+mdlGC19 = mdlcw*mdlee*i_/(mdlfloat2*mdlsw)-mdlee*i_*mdlsw/(mdlfloat6*mdlcw);
+
+mdlGC20 = (-mdlfloat5)*(mdlcw*mdlee*i_)/mdlsw+mdlee*i_*mdlsw/(mdlfloat2*mdlcw);
+
+mdlGC21 = mdlcw*mdlee*i_/(mdlfloat2*mdlsw)+mdlee*i_*mdlsw/(mdlfloat2*mdlcw);
+
+mdlGC22 = 3*mdlaS*mdlcggHHH*i_/(pi*mdlvev^3);
+
+mdlGC23 = 3*mdlaS*mdlcggHHH*mdlG/(pi*mdlvev^3);
+
+mdlGC24 = (-3)*mdlaS*mdlcggHHH*i_*mdlG^2/(pi*mdlvev^3);
+
+mdlGC25 = (-3)*mdlcHHHH*i_*mdlMH^2/mdlvev^2;
+
+mdlGC26 = mdlaS*mdlcggHH*i_/(pi*mdlvev^2);
+
+mdlGC27 = mdlaS*mdlcggHH*mdlG/(pi*mdlvev^2);
+
+mdlGC28 = (-mdlaS)*mdlcggHH*i_*mdlG^2/(pi*mdlvev^2);
+
+mdlGC29 = (-3)*mdlcHHH*i_*mdlMH^2/mdlvev;
+
+mdlGC30 = mdlaS*mdlcggH*i_/(mdlfloat2*pi*mdlvev);
+
+mdlGC31 = mdlaS*mdlcggH*mdlG/(mdlfloat2*pi*mdlvev);
+
+mdlGC32 = (-mdlfloat5)*(mdlaS*mdlcggH*i_*mdlG^2)/(pi*mdlvev);
+
+mdlGC33 = (-mdlfloat7)*(mdlee^2*mdlvev)/mdlsw^2;
+
+mdlGC34 = (-mdlfloat7)*(mdlee^2*i_*mdlvev)/mdlsw^2;
+
+mdlGC35 = mdlee^2*mdlvev/(mdlfloat8*mdlsw^2);
+
+mdlGC36 = (-mdlfloat5)*(mdlee^2*mdlvev)/mdlsw;
+
+mdlGC37 = mdlee^2*mdlvev/(mdlfloat2*mdlsw);
+
+mdlGC38 = (-mdlfloat7)*(mdlee^2*mdlvev)/mdlcw-mdlcw*mdlee^2*mdlvev/(mdlfloat8*mdlsw^2);
+
+mdlGC39 = mdlee^2*mdlvev/(mdlfloat8*mdlcw)-mdlcw*mdlee^2*mdlvev/(mdlfloat8*mdlsw^2);
+
+mdlGC40 = (-mdlfloat7)*(mdlee^2*mdlvev)/mdlcw+mdlcw*mdlee^2*mdlvev/(mdlfloat8*mdlsw^2);
+
+mdlGC41 = mdlee^2*mdlvev/(mdlfloat8*mdlcw)+mdlcw*mdlee^2*mdlvev/(mdlfloat8*mdlsw^2);
+
+mdlGC42 = (-mdlfloat5)*(mdlee^2*i_*mdlvev)-mdlcw^2*mdlee^2*i_*mdlvev/(mdlfloat8*mdlsw^2)-mdlee^2*i_*mdlsw^2*mdlvev/(mdlfloat8*mdlcw^2);
+
+mdlGC43 = mdlcttH*i_*mdlyt/sqrt(2);
+
+mdlGC44 = 3*mdlcttHHH*i_*mdlyt*sqrt(2)/mdlvev^2;
+
+mdlGC45 = mdlcttHH*i_*mdlyt*sqrt(2)/mdlvev;
+
+

@@ -1,6 +1,6 @@
 # This file was automatically created by FeynRules 2.3.49
 # Mathematica version: 13.2.1 for Linux x86 (64-bit) (January 27, 2023)
-# Date: Fri 24 Jul 2026 16:16:47
+# Date: Mon 27 Jul 2026 14:53:15
 
 
 
@@ -89,14 +89,6 @@ aEWM1 = Parameter(name = 'aEWM1',
                   lhablock = 'SMINPUTS',
                   lhacode = [ 1 ])
 
-Gf = Parameter(name = 'Gf',
-               nature = 'external',
-               type = 'real',
-               value = 0.0000116637,
-               texname = 'G_f',
-               lhablock = 'SMINPUTS',
-               lhacode = [ 2 ])
-
 aS = Parameter(name = 'aS',
                nature = 'external',
                type = 'real',
@@ -120,6 +112,14 @@ MZ = Parameter(name = 'MZ',
                texname = '\\text{MZ}',
                lhablock = 'MASS',
                lhacode = [ 23 ])
+
+MW = Parameter(name = 'MW',
+               nature = 'external',
+               type = 'real',
+               value = 80.3625,
+               texname = '\\text{MW}',
+               lhablock = 'MASS',
+               lhacode = [ 24 ])
 
 MT = Parameter(name = 'MT',
                nature = 'external',
@@ -175,6 +175,12 @@ aEW = Parameter(name = 'aEW',
                 value = '1/aEWM1',
                 texname = '\\alpha _{\\text{EW}}')
 
+sw2 = Parameter(name = 'sw2',
+                nature = 'internal',
+                type = 'real',
+                value = '1 - MW**2/MZ**2',
+                texname = '\\text{sw2}')
+
 G = Parameter(name = 'G',
               nature = 'internal',
               type = 'real',
@@ -229,24 +235,6 @@ yb = Parameter(name = 'yb',
                value = '0',
                texname = '\\text{yb}')
 
-MW = Parameter(name = 'MW',
-               nature = 'internal',
-               type = 'real',
-               value = 'cmath.sqrt(MZ**2/2. + cmath.sqrt(MZ**4/4. - (aEW*cmath.pi*MZ**2)/(Gf*cmath.sqrt(2))))',
-               texname = 'M_W')
-
-ee = Parameter(name = 'ee',
-               nature = 'internal',
-               type = 'real',
-               value = '2*cmath.sqrt(aEW)*cmath.sqrt(cmath.pi)',
-               texname = 'e')
-
-sw2 = Parameter(name = 'sw2',
-                nature = 'internal',
-                type = 'real',
-                value = '1 - MW**2/MZ**2',
-                texname = '\\text{sw2}')
-
 cw = Parameter(name = 'cw',
                nature = 'internal',
                type = 'real',
@@ -258,6 +246,12 @@ sw = Parameter(name = 'sw',
                type = 'real',
                value = 'cmath.sqrt(sw2)',
                texname = 's_w')
+
+ee = Parameter(name = 'ee',
+               nature = 'internal',
+               type = 'real',
+               value = '2*cmath.sqrt(aEW)*cmath.sqrt(cmath.pi)',
+               texname = 'e')
 
 g1 = Parameter(name = 'g1',
                nature = 'internal',
@@ -294,3 +288,4 @@ muH = Parameter(name = 'muH',
                 type = 'real',
                 value = 'cmath.sqrt(lam*vev**2)',
                 texname = '\\mu')
+

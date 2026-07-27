@@ -1,0 +1,54 @@
+#####Ninja21
+
+
+brack(ninjaidxt2x0mu0) =  0;
+
+brack(ninjaidxt1x0mu0) =  0;
+
+brack(ninjaidxt1x1mu0) =  0;
+
+#####Ninja22
+
+    acd65(1)=dotproduct(ninjaA0,ninjaE3);
+    acd65(2)=dotproduct(ninjaE3,spvae1e2);
+    acd65(3)=dotproduct(ninjaE3,spvae2e1);
+    acd65(4)=Wrapper(abb65,131);
+    acd65(5)=dotproduct(ninjaE3,spvak2e1);
+    acd65(6)=dotproduct(ninjaE3,spvae2k2);
+    acd65(7)=Wrapper(abb65,122);
+    acd65(8)=dotproduct(ninjaE3,spvak1e1);
+    acd65(9)=dotproduct(ninjaE3,spvae2k1);
+    acd65(10)=Wrapper(abb65,127);
+    acd65(11)=dotproduct(ninjaE3,spval3e1);
+    acd65(12)=dotproduct(ninjaE3,spvae2l3);
+    acd65(13)=dotproduct(ninjaE3,spvae1k2);
+    acd65(14)=dotproduct(ninjaE3,spvak2e2);
+    acd65(15)=dotproduct(ninjaE3,spvae1k1);
+    acd65(16)=dotproduct(ninjaE3,spvak1e2);
+    acd65(17)=dotproduct(ninjaE3,spvae1l3);
+    acd65(18)=dotproduct(ninjaE3,spval3e2);
+   acd65(19)= - acd65(11)*acd65(12);
+   acd65(20)=acd65(8)*acd65(9);
+   acd65(19)=acd65(19) + acd65(20);
+   acd65(19)=acd65(10)*acd65(19);
+   acd65(20)= - acd65(7)*acd65(5)*acd65(6);
+   acd65(21)=acd65(3)*acd65(1)*acd65(4);
+   acd65(19)=2*acd65(21) + acd65(20) + acd65(19);
+   acd65(19)=acd65(2)*acd65(19);
+   acd65(20)= - acd65(17)*acd65(18);
+   acd65(21)=acd65(15)*acd65(16);
+   acd65(20)=acd65(20) + acd65(21);
+   acd65(20)=acd65(10)*acd65(20);
+   acd65(21)= - acd65(7)*acd65(13)*acd65(14);
+   acd65(20)=acd65(21) + acd65(20);
+   acd65(20)=acd65(3)*acd65(20);
+   acd65(19)=acd65(20) + acd65(19);
+
+brack(ninjaidxt0x0mu0) = acd65(19);
+
+brack(ninjaidxt0x0mu2) =  0;
+
+brack(ninjaidxt0x1mu0) =  0;
+
+brack(ninjaidxt0x2mu0) =  0;
+

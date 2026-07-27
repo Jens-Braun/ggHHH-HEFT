@@ -1,0 +1,93 @@
+#####Ninja21
+
+
+brack(ninjaidxt2x0mu0) =  0;
+
+brack(ninjaidxt1x0mu0) =  0;
+
+brack(ninjaidxt1x1mu0) =  0;
+
+#####Ninja22
+
+    acd27(1)=dotproduct(ninjaA0,ninjaE3);
+    acd27(2)=Wrapper(abb27,26);
+    acd27(3)=dotproduct(ninjaE3,spvae2k1);
+    acd27(4)=Wrapper(abb27,31);
+    acd27(5)=dotproduct(ninjaE3,spval3e1);
+    acd27(6)=Wrapper(abb27,19);
+    acd27(7)=dotproduct(ninjaE3,spvak2e1);
+    acd27(8)=Wrapper(abb27,28);
+    acd27(9)=dotproduct(ninjaE3,spvae1l3);
+    acd27(10)=Wrapper(abb27,32);
+    acd27(11)=dotproduct(ninjaE3,spvak1e2);
+    acd27(12)=Wrapper(abb27,22);
+    acd27(13)=dotproduct(ninjaE3,spvae1k2);
+    acd27(14)=Wrapper(abb27,38);
+    acd27(15)=dotproduct(ninjaE3,spvae1l4);
+    acd27(16)=Wrapper(abb27,34);
+    acd27(17)=dotproduct(ninjaE3,spval4e1);
+    acd27(18)=Wrapper(abb27,36);
+    acd27(19)=dotproduct(ninjaE3,spvae1e2);
+    acd27(20)=dotproduct(ninjaE3,spvae2e1);
+    acd27(21)=Wrapper(abb27,7);
+    acd27(22)=Wrapper(abb27,10);
+    acd27(23)=Wrapper(abb27,15);
+    acd27(24)=Wrapper(abb27,42);
+    acd27(25)=Wrapper(abb27,18);
+    acd27(26)=Wrapper(abb27,29);
+    acd27(27)=Wrapper(abb27,37);
+    acd27(28)=Wrapper(abb27,14);
+    acd27(29)=Wrapper(abb27,35);
+    acd27(30)=Wrapper(abb27,24);
+    acd27(31)=Wrapper(abb27,40);
+    acd27(32)=Wrapper(abb27,27);
+    acd27(33)=Wrapper(abb27,43);
+    acd27(34)=Wrapper(abb27,41);
+    acd27(35)=Wrapper(abb27,39);
+   acd27(36)=acd27(4)*acd27(3);
+   acd27(37)=acd27(6)*acd27(5);
+   acd27(38)=acd27(8)*acd27(7);
+   acd27(39)=acd27(10)*acd27(9);
+   acd27(40)=acd27(12)*acd27(11);
+   acd27(41)=acd27(14)*acd27(13);
+   acd27(42)=acd27(16)*acd27(15);
+   acd27(43)=acd27(18)*acd27(17);
+   acd27(36)=acd27(43) + acd27(42) + acd27(41) + acd27(40) + acd27(39) + 
+   acd27(38) + acd27(37) + acd27(36);
+   acd27(36)=acd27(1)*acd27(36);
+   acd27(37)=acd27(2)*acd27(1)^2;
+   acd27(36)=2*acd27(37) + acd27(36);
+   acd27(37)=acd27(22)*acd27(3);
+   acd27(38)=acd27(25)*acd27(9);
+   acd27(39)=acd27(26)*acd27(13);
+   acd27(40)=acd27(27)*acd27(15);
+   acd27(37)=acd27(40) + acd27(39) + acd27(38) + acd27(37);
+   acd27(37)=acd27(5)*acd27(37);
+   acd27(38)=acd27(24)*acd27(3);
+   acd27(39)=acd27(31)*acd27(9);
+   acd27(40)=acd27(34)*acd27(13);
+   acd27(41)=acd27(35)*acd27(15);
+   acd27(38)=acd27(41) + acd27(40) + acd27(39) + acd27(38);
+   acd27(38)=acd27(17)*acd27(38);
+   acd27(39)= - acd27(23)*acd27(3);
+   acd27(40)=acd27(28)*acd27(9);
+   acd27(41)=acd27(29)*acd27(15);
+   acd27(39)=acd27(41) + acd27(40) + acd27(39);
+   acd27(39)=acd27(7)*acd27(39);
+   acd27(40)=acd27(30)*acd27(9);
+   acd27(41)= - acd27(32)*acd27(13);
+   acd27(42)=acd27(33)*acd27(15);
+   acd27(40)=acd27(42) + acd27(41) + acd27(40);
+   acd27(40)=acd27(11)*acd27(40);
+   acd27(41)=acd27(21)*acd27(20)*acd27(19);
+   acd27(36)=2*acd27(36) + acd27(41) + acd27(38) + acd27(37) + acd27(40) + 
+   acd27(39);
+
+brack(ninjaidxt0x0mu0) = acd27(36);
+
+brack(ninjaidxt0x0mu2) =  0;
+
+brack(ninjaidxt0x1mu0) =  0;
+
+brack(ninjaidxt0x2mu0) =  0;
+

@@ -1,0 +1,93 @@
+#####Ninja21
+
+
+brack(ninjaidxt2x0mu0) =  0;
+
+brack(ninjaidxt1x0mu0) =  0;
+
+brack(ninjaidxt1x1mu0) =  0;
+
+#####Ninja22
+
+    acd25(1)=dotproduct(ninjaA0,ninjaE3);
+    acd25(2)=Wrapper(abb25,36);
+    acd25(3)=dotproduct(ninjaE3,spvak1e1);
+    acd25(4)=Wrapper(abb25,31);
+    acd25(5)=dotproduct(ninjaE3,spvae2k1);
+    acd25(6)=Wrapper(abb25,6);
+    acd25(7)=dotproduct(ninjaE3,spvak1e2);
+    acd25(8)=Wrapper(abb25,21);
+    acd25(9)=dotproduct(ninjaE3,spvae1l4);
+    acd25(10)=Wrapper(abb25,29);
+    acd25(11)=dotproduct(ninjaE3,spvak2e1);
+    acd25(12)=Wrapper(abb25,44);
+    acd25(13)=dotproduct(ninjaE3,spval4e1);
+    acd25(14)=Wrapper(abb25,33);
+    acd25(15)=dotproduct(ninjaE3,spvae1k1);
+    acd25(16)=Wrapper(abb25,26);
+    acd25(17)=dotproduct(ninjaE3,spvae1k2);
+    acd25(18)=Wrapper(abb25,41);
+    acd25(19)=Wrapper(abb25,5);
+    acd25(20)=Wrapper(abb25,35);
+    acd25(21)=Wrapper(abb25,37);
+    acd25(22)=Wrapper(abb25,28);
+    acd25(23)=Wrapper(abb25,19);
+    acd25(24)=Wrapper(abb25,8);
+    acd25(25)=Wrapper(abb25,20);
+    acd25(26)=Wrapper(abb25,40);
+    acd25(27)=Wrapper(abb25,13);
+    acd25(28)=Wrapper(abb25,38);
+    acd25(29)=Wrapper(abb25,34);
+    acd25(30)=dotproduct(ninjaE3,spvae1e2);
+    acd25(31)=dotproduct(ninjaE3,spvae2e1);
+    acd25(32)=Wrapper(abb25,16);
+    acd25(33)=Wrapper(abb25,30);
+    acd25(34)=Wrapper(abb25,23);
+   acd25(35)=acd25(17)*acd25(18);
+   acd25(36)=acd25(15)*acd25(16);
+   acd25(37)=acd25(11)*acd25(12);
+   acd25(38)=acd25(7)*acd25(8);
+   acd25(39)=acd25(5)*acd25(6);
+   acd25(40)=acd25(3)*acd25(4);
+   acd25(41)=acd25(13)*acd25(14);
+   acd25(42)=acd25(9)*acd25(10);
+   acd25(43)=2*acd25(1);
+   acd25(44)=acd25(2)*acd25(43);
+   acd25(35)=acd25(44) + acd25(42) + acd25(41) + acd25(40) + acd25(39) + 
+   acd25(38) + acd25(37) + acd25(35) + acd25(36);
+   acd25(35)=acd25(35)*acd25(43);
+   acd25(36)=acd25(11)*acd25(27);
+   acd25(37)=acd25(7)*acd25(24);
+   acd25(38)=acd25(3)*acd25(20);
+   acd25(39)=acd25(13)*acd25(28);
+   acd25(36)=acd25(39) + acd25(38) + acd25(36) + acd25(37);
+   acd25(36)=acd25(9)*acd25(36);
+   acd25(37)=acd25(17)*acd25(34);
+   acd25(38)=acd25(15)*acd25(33);
+   acd25(39)=acd25(5)*acd25(23);
+   acd25(37)=acd25(39) + acd25(37) + acd25(38);
+   acd25(37)=acd25(13)*acd25(37);
+   acd25(38)=acd25(15)*acd25(29);
+   acd25(39)=acd25(5)*acd25(22);
+   acd25(38)=acd25(39) + acd25(38);
+   acd25(38)=acd25(11)*acd25(38);
+   acd25(39)=acd25(17)*acd25(26);
+   acd25(40)=acd25(15)*acd25(25);
+   acd25(39)=acd25(39) + acd25(40);
+   acd25(39)=acd25(7)*acd25(39);
+   acd25(40)=acd25(17)*acd25(21);
+   acd25(41)=acd25(5)*acd25(19);
+   acd25(40)=acd25(40) + acd25(41);
+   acd25(40)=acd25(3)*acd25(40);
+   acd25(41)=acd25(30)*acd25(31)*acd25(32);
+   acd25(35)=acd25(35) + acd25(36) + acd25(37) + acd25(40) + acd25(39) + 
+   acd25(41) + acd25(38);
+
+brack(ninjaidxt0x0mu0) = acd25(35);
+
+brack(ninjaidxt0x0mu2) =  0;
+
+brack(ninjaidxt0x1mu0) =  0;
+
+brack(ninjaidxt0x2mu0) =  0;
+

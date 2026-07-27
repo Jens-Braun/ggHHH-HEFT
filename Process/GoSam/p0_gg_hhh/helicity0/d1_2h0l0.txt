@@ -1,0 +1,3 @@
+#Procedure borndiag2
+Id diag1  =  - 1/4*TR^-1*c1*es12*spae1e2*spbe2e1*mdlGC22;
+

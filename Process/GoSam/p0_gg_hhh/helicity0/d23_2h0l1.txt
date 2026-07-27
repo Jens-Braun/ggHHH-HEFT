@@ -1,0 +1,14 @@
+*Abbreviations for diagram d23_2h0l1. Generated on Mon Jul 27 16:13:31 2026
+
+#####Abbreviations
+
+
+#####R2
+
+R2d23 =  0;
+
+#####Diagram
+
+
+brack =  0;
+

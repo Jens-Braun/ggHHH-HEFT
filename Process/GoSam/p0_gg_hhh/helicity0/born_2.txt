@@ -1,0 +1,20 @@
+#####Abbreviations
+
+    abb(1)=TR^-1;
+    abb(2)=1/( - mdlMH^2 + es34 + i_*mdlMH*mdlWH);
+    abb(3)=1/( - mdlMH^2 + es45 + i_*mdlMH*mdlWH);
+    abb(4)=1/( - mdlMH^2 + es12 + i_*mdlMH*mdlWH);
+    abb(5)=1/(2*mdlMH^2 - es34 - es45 + es12 + i_*mdlMH*mdlWH);
+   abb(6)= - i_*mdlGC26;
+   abb(7)=abb(4)*mdlGC30;
+   abb(8)=mdlGC29*abb(7);
+   abb(6)=abb(6) + abb(8);
+   abb(8)=abb(5) + abb(2) + abb(3);
+   abb(6)=mdlGC29*abb(8)*abb(6);
+   abb(7)= - i_*mdlGC25*abb(7);
+   abb(6)=abb(6) - mdlGC22 + abb(7);
+   abb(6)=1/4*abb(1)*spbe2e1*spae1e2*es12*abb(6);
+
+#####Diagrams
+amplitude = c1*abb(6);
+

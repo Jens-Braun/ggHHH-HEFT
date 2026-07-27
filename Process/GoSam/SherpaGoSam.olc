@@ -1,0 +1,14 @@
+# vim: syntax=olp
+#@OLP GoSam 3.0.3
+#@IgnoreUnknown True
+#@IgnoreCase False
+#@SyntaxExtensions 
+InterfaceVersion BLHA2 | OK
+CorrectionType QCD | OK
+IRregularisation CDR | OK
+WidthScheme FixedWidth | OK
+MassiveParticles 6 24 23 25 | OK
+AmplitudeType LoopInduced | OK
+CouplingPower QCD 2 | OK
+CouplingPower QED 3 | OK
+21 21 -> 25 25 25 | 1 0

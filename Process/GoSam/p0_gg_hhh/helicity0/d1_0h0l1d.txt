@@ -1,0 +1,87 @@
+#####Derive0
+
+    acd1(1)=dotproduct(qshift,qshift);
+    acd1(2)=Wrapper(abb1,12);
+    acd1(3)=dotproduct(qshift,spvak1e1);
+    acd1(4)=Wrapper(abb1,6);
+    acd1(5)=dotproduct(qshift,spvae1k1);
+    acd1(6)=Wrapper(abb1,14);
+    acd1(7)=dotproduct(qshift,spvak2e1);
+    acd1(8)=Wrapper(abb1,16);
+    acd1(9)=dotproduct(qshift,spvae1k2);
+    acd1(10)=Wrapper(abb1,15);
+    acd1(11)=dotproduct(qshift,spvae1e2);
+    acd1(12)=dotproduct(qshift,spvae2e1);
+    acd1(13)=Wrapper(abb1,13);
+    acd1(14)=Wrapper(abb1,11);
+    acd1(15)=Wrapper(abb1,10);
+    acd1(16)=Wrapper(abb1,7);
+   acd1(17)=acd1(13)*acd1(11);
+   acd1(17)= - acd1(15) + acd1(17);
+   acd1(17)=acd1(12)*acd1(17);
+   acd1(18)=acd1(2)*acd1(1);
+   acd1(19)= - acd1(4)*acd1(3);
+   acd1(20)= - acd1(6)*acd1(5);
+   acd1(21)= - acd1(8)*acd1(7);
+   acd1(22)= - acd1(10)*acd1(9);
+   acd1(23)= - acd1(14)*acd1(11);
+
+brack = acd1(16) + acd1(17) + acd1(18) + acd1(19) + acd1(20) + acd1(21) + 
+      acd1(22) + acd1(23);
+
+#####Derive1
+
+    acd1(1)=SUBSCRIPT(qshift,iv1);
+    acd1(2)=Wrapper(abb1,12);
+    acd1(3)=SUBSCRIPT(spvak1e1,iv1);
+    acd1(4)=Wrapper(abb1,6);
+    acd1(5)=SUBSCRIPT(spvae1k1,iv1);
+    acd1(6)=Wrapper(abb1,14);
+    acd1(7)=SUBSCRIPT(spvak2e1,iv1);
+    acd1(8)=Wrapper(abb1,16);
+    acd1(9)=SUBSCRIPT(spvae1k2,iv1);
+    acd1(10)=Wrapper(abb1,15);
+    acd1(11)=SUBSCRIPT(spvae1e2,iv1);
+    acd1(12)=dotproduct(qshift,spvae2e1);
+    acd1(13)=Wrapper(abb1,13);
+    acd1(14)=Wrapper(abb1,11);
+    acd1(15)=SUBSCRIPT(spvae2e1,iv1);
+    acd1(16)=dotproduct(qshift,spvae1e2);
+    acd1(17)=Wrapper(abb1,10);
+   acd1(18)= - acd1(12)*acd1(13);
+   acd1(18)=acd1(14) + acd1(18);
+   acd1(18)=acd1(11)*acd1(18);
+   acd1(19)= - acd1(16)*acd1(13);
+   acd1(19)=acd1(17) + acd1(19);
+   acd1(19)=acd1(15)*acd1(19);
+   acd1(20)=acd1(2)*acd1(1);
+   acd1(21)=acd1(4)*acd1(3);
+   acd1(22)=acd1(6)*acd1(5);
+   acd1(23)=acd1(8)*acd1(7);
+   acd1(24)=acd1(10)*acd1(9);
+
+brack = acd1(18) + acd1(19) - 2*acd1(20) + acd1(21) + acd1(22) + acd1(23) + 
+      acd1(24);
+
+#####Derive2
+
+    acd1(1)=d(iv1,iv2);
+    acd1(2)=Wrapper(abb1,12);
+    acd1(3)=SUBSCRIPT(spvae1e2,iv1);
+    acd1(4)=SUBSCRIPT(spvae2e1,iv2);
+    acd1(5)=Wrapper(abb1,13);
+    acd1(6)=SUBSCRIPT(spvae1e2,iv2);
+    acd1(7)=SUBSCRIPT(spvae2e1,iv1);
+   acd1(8)=acd1(4)*acd1(3);
+   acd1(9)=acd1(7)*acd1(6);
+   acd1(8)=acd1(9) + acd1(8);
+   acd1(8)=acd1(5)*acd1(8);
+   acd1(9)=acd1(2)*acd1(1);
+
+brack = acd1(8) + 2*acd1(9);
+
+#####Derive3
+
+
+brack =  0;
+

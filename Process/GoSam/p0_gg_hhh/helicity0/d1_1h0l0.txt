@@ -1,0 +1,3 @@
+#Procedure borndiag1
+Id diag1  =  0;
+

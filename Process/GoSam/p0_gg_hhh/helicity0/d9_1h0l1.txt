@@ -1,0 +1,14 @@
+*Abbreviations for diagram d9_1h0l1. Generated on Mon Jul 27 16:13:30 2026
+
+#####Abbreviations
+
+
+#####R2
+
+R2d9 =  0;
+
+#####Diagram
+
+
+brack =  0;
+

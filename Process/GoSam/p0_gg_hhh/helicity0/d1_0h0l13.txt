@@ -1,0 +1,75 @@
+#####Ninja31
+
+    acd1(1)=dotproduct(ninjaE3,spvae1e2);
+    acd1(2)=dotproduct(ninjaE3,spvae2e1);
+    acd1(3)=Wrapper(abb1,13);
+   acd1(4)=acd1(3)*acd1(2)*acd1(1);
+
+brack(ninjaidxt3mu0) =   0;
+
+brack(ninjaidxt2mu0) =  acd1(4);
+
+#####Ninja32
+
+    acd1(1)=dotproduct(ninjaE3,spvae2e1);
+    acd1(2)=dotproduct(ninjaE4,spvae1e2);
+    acd1(3)=Wrapper(abb1,13);
+    acd1(4)=dotproduct(ninjaE3,spvae1e2);
+    acd1(5)=dotproduct(ninjaE4,spvae2e1);
+    acd1(6)=Wrapper(abb1,12);
+    acd1(7)=dotproduct(ninjaA,ninjaE3);
+    acd1(8)=dotproduct(ninjaA,spvae2e1);
+    acd1(9)=dotproduct(ninjaA,spvae1e2);
+    acd1(10)=dotproduct(ninjaE3,spvak1e1);
+    acd1(11)=Wrapper(abb1,6);
+    acd1(12)=Wrapper(abb1,10);
+    acd1(13)=Wrapper(abb1,11);
+    acd1(14)=dotproduct(ninjaE3,spvae1k1);
+    acd1(15)=Wrapper(abb1,14);
+    acd1(16)=dotproduct(ninjaE3,spvae1k2);
+    acd1(17)=Wrapper(abb1,15);
+    acd1(18)=dotproduct(ninjaE3,spvak2e1);
+    acd1(19)=Wrapper(abb1,16);
+    acd1(20)=dotproduct(ninjaA,ninjaA);
+    acd1(21)=dotproduct(ninjaA,spvak1e1);
+    acd1(22)=dotproduct(ninjaA,spvae1k1);
+    acd1(23)=dotproduct(ninjaA,spvae1k2);
+    acd1(24)=dotproduct(ninjaA,spvak2e1);
+    acd1(25)=Wrapper(abb1,7);
+   acd1(26)=acd1(4)*acd1(3);
+   acd1(27)=acd1(26)*acd1(5);
+   acd1(28)=acd1(1)*acd1(3);
+   acd1(29)=acd1(28)*acd1(2);
+   acd1(27)=acd1(6) + acd1(27) + acd1(29);
+   acd1(26)=acd1(8)*acd1(26);
+   acd1(28)=acd1(9)*acd1(28);
+   acd1(29)=acd1(12)*acd1(1);
+   acd1(30)=acd1(13)*acd1(4);
+   acd1(31)=acd1(7)*acd1(6);
+   acd1(32)=acd1(10)*acd1(11);
+   acd1(33)=acd1(14)*acd1(15);
+   acd1(34)=acd1(16)*acd1(17);
+   acd1(35)=acd1(18)*acd1(19);
+   acd1(26)=acd1(35) + acd1(34) + acd1(33) + acd1(32) + 2*acd1(31) + acd1(30)
+    + acd1(29) + acd1(26) + acd1(28);
+   acd1(28)=ninjaP*acd1(27);
+   acd1(29)=acd1(9)*acd1(3);
+   acd1(29)=acd1(12) + acd1(29);
+   acd1(29)=acd1(8)*acd1(29);
+   acd1(30)=acd1(13)*acd1(9);
+   acd1(31)=acd1(20)*acd1(6);
+   acd1(32)=acd1(21)*acd1(11);
+   acd1(33)=acd1(22)*acd1(15);
+   acd1(34)=acd1(23)*acd1(17);
+   acd1(35)=acd1(24)*acd1(19);
+   acd1(28)=acd1(25) + acd1(35) + acd1(34) + acd1(33) + acd1(32) + acd1(31) + 
+   acd1(30) + acd1(28) + acd1(29);
+
+brack(ninjaidxt1mu0) =  acd1(26);
+
+brack(ninjaidxt1mu2) =   0;
+
+brack(ninjaidxt0mu0) =  acd1(28);
+
+brack(ninjaidxt0mu2) =  acd1(27);
+
