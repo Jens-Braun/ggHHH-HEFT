@@ -14,6 +14,8 @@ ME_GENERATORS:
 PARTICLE_DATA:
   25:
     Stable: 1
+    Width: 0
+
 
 GOSAM:
   IRregularisation: CDR
@@ -31,11 +33,10 @@ GOSAM:
   Parameters:
     EFTcount: 12
 
-
 PROCESSES:
 - 21 21 -> 25 25 25:
     ME_Generator: Amegic
     Order: {QCD: 2, EW: 3}
     Enable_MHV: 12
     Loop_Generator: GoSam
-    Integrator: Rambo
+    Integrator: fsrchannels3
