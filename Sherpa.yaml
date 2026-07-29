@@ -8,6 +8,8 @@ FRAGMENTATION: None
 EW_SCHEME: alphamZ
 WIDTH_SCHEME: Fixed
 
+EVENT_GENERATION_MODE: Weighted
+
 ME_GENERATORS:
   - Amegic
 
@@ -15,7 +17,7 @@ PARTICLE_DATA:
   25:
     Stable: 1
     Width: 0
-
+    Mass: 125
 
 GOSAM:
   IRregularisation: CDR
@@ -32,7 +34,22 @@ GOSAM:
     loop_suppressed_Born: "True"
   Parameters:
     EFTcount: 12
+    cHHH: 1
+    cHHHH: 1
+    cttH: 1
+    cttHH: 0
+    cttHHH: 0
+    cggH: 0
+    cggHH: 0
+    cggHHH: 0
+  ParameterVariations:
+    cttHH_only: {cttHH: 1}
+    cttHHH_only: {cttHHH: 1}
+    c_all: { cttHHH: 1, cggH: 1, cggHH: 1, cggHHH: 1 }
 
+VARIATIONS:
+  - GoSam
+    
 PROCESSES:
 - 21 21 -> 25 25 25:
     ME_Generator: Amegic
@@ -40,3 +57,9 @@ PROCESSES:
     Enable_MHV: 12
     Loop_Generator: GoSam
     Integrator: fsrchannels3
+
+
+ANALYSIS: Rivet
+RIVET:
+  ANALYSES:
+    - MC_GGHHH
