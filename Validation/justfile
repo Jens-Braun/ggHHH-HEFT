@@ -1,0 +1,22 @@
+[default]
+run:
+    Sherpa
+
+build:
+    Sherpa
+    ./makelibs
+
+full:
+    Sherpa Setup.yaml
+    Sherpa
+    ./makelibs
+    Sherpa
+
+rebuild: very-clean build
+
+clean:
+    rm Results.zip*
+
+very-clean:
+    rm -rf gosam_process gosam.crashed Process References.tex makelibs Results.zip*
+

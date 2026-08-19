@@ -1,0 +1,25 @@
+EVENTS: 10000
+BEAMS: 2212
+BEAM_ENERGIES: 6500
+
+MI_HANDLER: None
+FRAGMENTATION: None
+
+EW_SCHEME: alphamZ
+WIDTH_SCHEME: Fixed
+
+ME_GENERATORS:
+  - Amegic
+
+PARTICLE_DATA:
+  25:
+    Stable: 1
+    Width: 0
+  5:
+    Yukawa: 5
+    
+PROCESSES:
+- 5 -5 -> 25 25:
+    ME_Generator: Amegic
+    Order: {QCD: 0, EW: 2}
+    
