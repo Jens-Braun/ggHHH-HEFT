@@ -1,6 +1,6 @@
 # This file was automatically created by FeynRules 2.3.49
 # Mathematica version: 13.2.1 for Linux x86 (64-bit) (January 27, 2023)
-# Date: Fri 24 Jul 2026 16:16:47
+# Date: Wed 19 Aug 2026 18:25:24
 
 
 from __future__ import division
@@ -384,3 +384,4 @@ G__plus__ = Particle(pdg_code = 251,
                      Y = 0)
 
 G__minus__ = G__plus__.anti()
+

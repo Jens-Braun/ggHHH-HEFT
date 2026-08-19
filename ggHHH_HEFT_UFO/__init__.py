@@ -5,7 +5,7 @@ from . import lorentz
 from . import parameters
 from . import vertices
 from . import coupling_orders
-#from . import write_param_card
+#import write_param_card
 from . import propagators
 from . import object_library
 from . import function_library

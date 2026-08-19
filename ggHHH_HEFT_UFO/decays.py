@@ -1,6 +1,6 @@
 # This file was automatically created by FeynRules 2.3.49
 # Mathematica version: 13.2.1 for Linux x86 (64-bit) (January 27, 2023)
-# Date: Fri 24 Jul 2026 16:16:47
+# Date: Wed 19 Aug 2026 18:25:24
 
 
 from .object_library import all_decays, Decay
@@ -9,8 +9,8 @@ from . import particles as P
 
 Decay_H = Decay(name = 'Decay_H',
                 particle = P.H,
-                partial_widths = {(P.g,P.g):'(aS**2*cggH**2*MH**6)/(32.*cmath.pi**3*vev**2*abs(MH)**3)',
-                                  (P.t,P.t__tilde__):'((3*cttH**2*MH**2*yt**2 - 12*cttH**2*MT**2*yt**2)*cmath.sqrt(MH**4 - 4*MH**2*MT**2))/(16.*cmath.pi*abs(MH)**3)'})
+                partial_widths = {(P.t,P.t__tilde__):'((3*cttH**2*MH**2*yt**2 - 12*cttH**2*MT**2*yt**2)*cmath.sqrt(MH**4 - 4*MH**2*MT**2))/(16.*cmath.pi*abs(MH)**3)',
+                                  (P.g,P.g):'(MH**2*((aS**2*cggH**2*MH**4)/(cmath.pi**2*vev**2) + (16*aS**2*ctggH**2*MH**4)/(cmath.pi**2*vev**2)))/(32.*cmath.pi*abs(MH)**3)'})
 
 Decay_Z = Decay(name = 'Decay_Z',
                 particle = P.Z,
@@ -40,3 +40,4 @@ Decay_W__plus__ = Decay(name = 'Decay_W__plus__',
 Decay_t = Decay(name = 'Decay_t',
                 particle = P.t,
                 partial_widths = {(P.W__plus__,P.b):'((MT**2 - MW**2)*((3*ee**2*MT**2)/(2.*sw**2) + (3*ee**2*MT**4)/(2.*MW**2*sw**2) - (3*ee**2*MW**2)/sw**2))/(96.*cmath.pi*abs(MT)**3)'})
+

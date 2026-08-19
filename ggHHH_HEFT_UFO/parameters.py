@@ -1,6 +1,6 @@
 # This file was automatically created by FeynRules 2.3.49
 # Mathematica version: 13.2.1 for Linux x86 (64-bit) (January 27, 2023)
-# Date: Mon 27 Jul 2026 14:53:15
+# Date: Wed 19 Aug 2026 18:25:24
 
 
 
@@ -80,6 +80,78 @@ cggHHH = Parameter(name = 'cggHHH',
                    texname = 'c_{\\text{ggHHH}}',
                    lhablock = 'HEFT',
                    lhacode = [ 8 ])
+
+cgggH = Parameter(name = 'cgggH',
+                  nature = 'external',
+                  type = 'real',
+                  value = 0,
+                  texname = 'c_{\\text{gggH}}',
+                  lhablock = 'HEFT',
+                  lhacode = [ 9 ])
+
+cgggHH = Parameter(name = 'cgggHH',
+                   nature = 'external',
+                   type = 'real',
+                   value = 0,
+                   texname = 'c_{\\text{gggHH}}',
+                   lhablock = 'HEFT',
+                   lhacode = [ 10 ])
+
+cgggHHH = Parameter(name = 'cgggHHH',
+                    nature = 'external',
+                    type = 'real',
+                    value = 0,
+                    texname = 'c_{\\text{gggHHH}}',
+                    lhablock = 'HEFT',
+                    lhacode = [ 11 ])
+
+ctggH = Parameter(name = 'ctggH',
+                  nature = 'external',
+                  type = 'real',
+                  value = 0,
+                  texname = '\\tilde{c}_{\\text{ggH}}',
+                  lhablock = 'HEFT',
+                  lhacode = [ 12 ])
+
+ctggHH = Parameter(name = 'ctggHH',
+                   nature = 'external',
+                   type = 'real',
+                   value = 0,
+                   texname = '\\tilde{c}_{\\text{ggHH}}',
+                   lhablock = 'HEFT',
+                   lhacode = [ 13 ])
+
+ctggHHH = Parameter(name = 'ctggHHH',
+                    nature = 'external',
+                    type = 'real',
+                    value = 0,
+                    texname = '\\tilde{c}_{\\text{ggHHH}}',
+                    lhablock = 'HEFT',
+                    lhacode = [ 14 ])
+
+ctgggH = Parameter(name = 'ctgggH',
+                   nature = 'external',
+                   type = 'real',
+                   value = 0,
+                   texname = '\\tilde{c}_{\\text{gggH}}',
+                   lhablock = 'HEFT',
+                   lhacode = [ 15 ])
+
+ctgggHH = Parameter(name = 'ctgggHH',
+                    nature = 'external',
+                    type = 'real',
+                    value = 0,
+                    texname = '\\tilde{c}_{\\text{gggHH}}',
+                    lhablock = 'HEFT',
+                    lhacode = [ 16 ])
+
+ctgggHHH = Parameter(name = 'ctgggHHH',
+                     nature = 'external',
+                     type = 'real',
+                     value = 0,
+                     texname = '\\tilde{c}_{\\text{gggHHH}}',
+                     lhablock = 'HEFT',
+                     lhacode = [ 17 ])
 
 aEWM1 = Parameter(name = 'aEWM1',
                   nature = 'external',
