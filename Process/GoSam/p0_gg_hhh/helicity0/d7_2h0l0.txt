@@ -1,4 +1,0 @@
-Id diag7  = 1/4/( - mdlMH^2 + es12 + i_*mdlMH*mdlWH)/(2*mdlMH^2 - es34 - es45
-       + es12 + i_*mdlMH*mdlWH)*TR^-1*c1*es12*spae1e2*spbe2e1*mdlGC29^2*
-      mdlGC30;
-

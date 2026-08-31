@@ -7,6 +7,8 @@ build:
     ./makelibs
 
 full:
+    Sherpa Setup.yaml
+    ./makelibs
     Sherpa
     ./makelibs
     Sherpa
