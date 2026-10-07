@@ -40,7 +40,7 @@ GOSAM:
   IRregularisation: CDR
   BornType: LoopInduced
   AutoSetParameters: False
-  EWScheme: none
+  SetEWScheme: False
   Settings:
     model: "FeynRules, ../../ggHHH_HEFT_UFO"
     filter.particles: U:0,D:0,S:0,C:0,B:0
