@@ -1,18 +1,20 @@
-EVENTS: 100000
+EVENTS: 10000
 BEAMS: 2212
 BEAM_ENERGIES: 7000
 
-PDF_SET: NNPDF23_nlo_as_0119
+PDF_SET: PDF4LHC21_40_pdfas
 
 MI_HANDLER: None
 FRAGMENTATION: None
 BEAM_REMNANTS: false
-SHOWER_GENERATOR: None
+# SHOWER_GENERATOR: None
 
 EW_SCHEME: alphamZ
 WIDTH_SCHEME: Fixed
 
-SCALES: VAR{sqr(250)}
+# SCALES: VAR{0.5*Abs2(p[2]+p[3]+p[4])}
+MEPS:
+  CORE_SCALE: VAR{0.5*Abs2(p[2]+p[3]+p[4])}
 
 EVENT_GENERATION_MODE: Weighted
 ME_GENERATORS:
@@ -20,10 +22,20 @@ ME_GENERATORS:
 
 PARTICLE_DATA:
   25:
-    Stable: 1
+    # Stable: 1
     Width: 0
     Mass: 125
+  5:
+    Yukawa: 4.2
 
+HARD_DECAYS:
+  Enabled: True
+  Use_HO_SM_Widths: False
+  Apply_Branching_Ratios: false
+  Spin_Correlations: 0
+  Channels:
+    25,5,-5:    { Status: 2 }
+    
 GOSAM:
   IRregularisation: CDR
   BornType: LoopInduced
@@ -57,10 +69,16 @@ GOSAM:
     ctggH:   0
     ctggHH:  0
     ctggHHH: 0
-  # ParameterVariations:
-  #   cttHH_only: {cttHH: 1}
-  #   cttHHH_only: {cttHHH: 1}
-  #   c_all: { cttHHH: 1, cggH: 1, cggHH: 1, cggHHH: 1 }
+  ParameterVariations:
+    sm: {}
+    mcfm_1: {cHHH: 0.6, cHHHH: 60}
+    mcfm_2: {cHHH: 1.2, cHHHH: -55}
+    mcfm_3: {cHHH: 6, cttHH: 0.6}
+    mcfm_4: {cHHHH: -65, cttHH: 0.4}
+    mcfm_5: {cHHH: 1.5, cttHHH: 1.5}
+    mcfm_6: {cHHHH: -25, cttHHH: -1}
+    mcfm_7: {cHHH: 1.5, cHHHH: 10, cttHHH: 1.8}
+    mcfm_8: {cHHH: 0.7, cHHHH: -60, cttHH: -1}
 
 # VARIATIONS:
 #   - GoSam
@@ -74,10 +92,13 @@ PROCESSES:
     Integrator: fsrchannels3
 
 
-# ANALYSIS: Rivet
-# RIVET:
-#   ANALYSES:
-#     - MC_GGHHH
+ANALYSIS: Rivet
+RIVET:
+  --ignore-beams: 1
+  ANALYSES:
+    # - MC_ggHHH
+    - MC_FSPARTICLES
+    - MC_JETS
 
 SELECTORS:
-  - [PT, 25, 1, 100000]
+  - [PT, 25, 3, 100000]
