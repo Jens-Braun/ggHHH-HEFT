@@ -732,7 +732,7 @@ LYukawa := Block[{},
 
 L4 := Block[{mu, nu, rho, sigma, lambda, aa, bb, cc},
   aS / 8 / Pi FS[G,mu,nu,aa] FS[G,mu,nu,aa] (cggH H / vev + cggHH H^2 / vev^2 + cggHHH H^3 / vev^3)
-  + aS / 4 / Pi Eps[mu, nu, rho, sigma] FS[G,mu,nu,aa] FS[G,rho,sigma,aa] (ctggH H / vev + ctggHH H^2 / vev^2 + ctggHHH H^3 / vev^3)
+  + aS / 12 / Pi Eps[mu, nu, rho, sigma] FS[G,mu,nu,aa] FS[G,rho,sigma,aa] (ctggH H / vev + ctggHH H^2 / vev^2 + ctggHHH H^3 / vev^3)
   + gs^3 / 8 / Pi f[aa,bb,cc] FS[G,mu,nu,aa] FS[G,nu,rho,bb] FS[G,rho,mu,cc] (cgggH H / vev + cgggHH H^2 / vev^2 + cgggHHH H^3 / vev^3)
   + gs^3 / 4 / Pi f[aa,bb,cc] Eps[mu,nu,sigma,lambda] FS[G,sigma,lambda,aa] FS[G,nu,rho,bb] FS[G,rho,mu,cc] (ctgggH H / vev + ctgggHH H^2 / vev^2 + ctgggHHH H^3 / vev^3)
 ];

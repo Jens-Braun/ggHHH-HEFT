@@ -8,9 +8,11 @@ import iminuit
 import numpy as np
 from iminuit.cost import LeastSquares
 from iminuit.typing import Model
+
 from model import N_COEFFS, model
 
-XSEC_SM = 4.85758e-05
+XSEC_SM = 5.08443e-05
+# XSEC_SM = 1
 
 xsecs = []
 for file in os.listdir():
@@ -40,7 +42,7 @@ with open("fit.json", "w") as f:
         json.dumps(
             {
                 "coeffs": list(np.array(m.values) / XSEC_SM),
-                "cov": (cast(iminuit.util.Matrix, m.covariance) / XSEC_SM).tolist(),
+                "cov": (cast(iminuit.util.Matrix, m.covariance) / XSEC_SM / XSEC_SM).tolist(),
             },
             indent=2,
         )

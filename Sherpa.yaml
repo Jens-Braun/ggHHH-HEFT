@@ -7,14 +7,14 @@ PDF_SET: PDF4LHC21_40_pdfas
 MI_HANDLER: None
 FRAGMENTATION: None
 BEAM_REMNANTS: false
-# SHOWER_GENERATOR: None
+SHOWER_GENERATOR: None
 
 EW_SCHEME: alphamZ
 WIDTH_SCHEME: Fixed
 
-# SCALES: VAR{0.5*Abs2(p[2]+p[3]+p[4])}
-MEPS:
-  CORE_SCALE: VAR{0.5*Abs2(p[2]+p[3]+p[4])}
+SCALES: VAR{0.25*Abs2(p[2]+p[3]+p[4])}
+# MEPS:
+#   CORE_SCALE: VAR{0.5*Abs2(p[2]+p[3]+p[4])}
 
 EVENT_GENERATION_MODE: Weighted
 ME_GENERATORS:
@@ -29,7 +29,7 @@ PARTICLE_DATA:
     Yukawa: 4.2
 
 HARD_DECAYS:
-  Enabled: True
+  Enabled: False
   Use_HO_SM_Widths: False
   Apply_Branching_Ratios: false
   Spin_Correlations: 0
