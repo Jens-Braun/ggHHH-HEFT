@@ -19,6 +19,7 @@ SCALES: VAR{0.25*Abs2(p[2]+p[3]+p[4])}
 EVENT_GENERATION_MODE: Weighted
 ME_GENERATORS:
   - Amegic
+1/ALPHAQED(MZ): 132.048
 
 PARTICLE_DATA:
   25:
@@ -55,7 +56,7 @@ GOSAM:
     WH: 0
     WT: 0
     ymt: 173
-    aEWM1: 127.9
+    aEWM1: 132.048
     MZ: 91.1876
     MW: 80.3625
     cHHH:    1
