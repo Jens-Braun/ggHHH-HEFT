@@ -1,6 +1,6 @@
 # This file was automatically created by FeynRules 2.3.49
 # Mathematica version: 13.2.1 for Linux x86 (64-bit) (January 27, 2023)
-# Date: Wed 19 Aug 2026 18:25:24
+# Date: Mon 23 Nov 2026 16:42:41
 
 
 from .object_library import all_couplings, Coupling
@@ -90,7 +90,7 @@ GC_20 = Coupling(name = 'GC_20',
                  order = {'NP':1,'QCD':2,'QED':3,'QL':1})
 
 GC_21 = Coupling(name = 'GC_21',
-                 value = '(-3*aS*ctggHHH*complex(0,1))/(2.*cmath.pi*vev**3)',
+                 value = '(-3*aS*ctggHHH*complex(0,1))/(8.*cmath.pi*vev**3)',
                  order = {'NP':1,'QCD':2,'QED':3,'QL':1})
 
 GC_22 = Coupling(name = 'GC_22',
@@ -98,7 +98,7 @@ GC_22 = Coupling(name = 'GC_22',
                  order = {'NP':1,'QCD':3,'QED':3,'QL':1})
 
 GC_23 = Coupling(name = 'GC_23',
-                 value = '(-3*aS*ctggHHH*G)/(cmath.pi*vev**3)',
+                 value = '(-3*aS*ctggHHH*G)/(4.*cmath.pi*vev**3)',
                  order = {'NP':1,'QCD':3,'QED':3,'QL':1})
 
 GC_24 = Coupling(name = 'GC_24',
@@ -106,7 +106,7 @@ GC_24 = Coupling(name = 'GC_24',
                  order = {'NP':1,'QCD':3,'QED':3,'QL':1})
 
 GC_25 = Coupling(name = 'GC_25',
-                 value = '(3*ctgggHHH*G**3)/(2.*cmath.pi*vev**3)',
+                 value = '(3*ctgggHHH*G**3)/(8.*cmath.pi*vev**3)',
                  order = {'NP':1,'QCD':3,'QED':3,'QL':1})
 
 GC_26 = Coupling(name = 'GC_26',
@@ -118,7 +118,7 @@ GC_27 = Coupling(name = 'GC_27',
                  order = {'NP':1,'QCD':2,'QED':2,'QL':1})
 
 GC_28 = Coupling(name = 'GC_28',
-                 value = '-0.5*(aS*ctggHH*complex(0,1))/(cmath.pi*vev**2)',
+                 value = '-0.125*(aS*ctggHH*complex(0,1))/(cmath.pi*vev**2)',
                  order = {'NP':1,'QCD':2,'QED':2,'QL':1})
 
 GC_29 = Coupling(name = 'GC_29',
@@ -126,7 +126,7 @@ GC_29 = Coupling(name = 'GC_29',
                  order = {'NP':1,'QCD':3,'QED':2,'QL':1})
 
 GC_30 = Coupling(name = 'GC_30',
-                 value = '-((aS*ctggHH*G)/(cmath.pi*vev**2))',
+                 value = '-0.25*(aS*ctggHH*G)/(cmath.pi*vev**2)',
                  order = {'NP':1,'QCD':3,'QED':2,'QL':1})
 
 GC_31 = Coupling(name = 'GC_31',
@@ -134,7 +134,7 @@ GC_31 = Coupling(name = 'GC_31',
                  order = {'NP':1,'QCD':3,'QED':2,'QL':1})
 
 GC_32 = Coupling(name = 'GC_32',
-                 value = '(ctgggHH*G**3)/(2.*cmath.pi*vev**2)',
+                 value = '(ctgggHH*G**3)/(8.*cmath.pi*vev**2)',
                  order = {'NP':1,'QCD':3,'QED':2,'QL':1})
 
 GC_33 = Coupling(name = 'GC_33',
@@ -146,7 +146,7 @@ GC_34 = Coupling(name = 'GC_34',
                  order = {'NP':1,'QCD':2,'QED':1,'QL':1})
 
 GC_35 = Coupling(name = 'GC_35',
-                 value = '-0.25*(aS*ctggH*complex(0,1))/(cmath.pi*vev)',
+                 value = '-0.0625*(aS*ctggH*complex(0,1))/(cmath.pi*vev)',
                  order = {'NP':1,'QCD':2,'QED':1,'QL':1})
 
 GC_36 = Coupling(name = 'GC_36',
@@ -154,7 +154,7 @@ GC_36 = Coupling(name = 'GC_36',
                  order = {'NP':1,'QCD':3,'QED':1,'QL':1})
 
 GC_37 = Coupling(name = 'GC_37',
-                 value = '-0.5*(aS*ctggH*G)/(cmath.pi*vev)',
+                 value = '-0.125*(aS*ctggH*G)/(cmath.pi*vev)',
                  order = {'NP':1,'QCD':3,'QED':1,'QL':1})
 
 GC_38 = Coupling(name = 'GC_38',
@@ -162,7 +162,7 @@ GC_38 = Coupling(name = 'GC_38',
                  order = {'NP':1,'QCD':3,'QED':1,'QL':1})
 
 GC_39 = Coupling(name = 'GC_39',
-                 value = '(ctgggH*G**3)/(4.*cmath.pi*vev)',
+                 value = '(ctgggH*G**3)/(16.*cmath.pi*vev)',
                  order = {'NP':1,'QCD':3,'QED':1,'QL':1})
 
 GC_40 = Coupling(name = 'GC_40',

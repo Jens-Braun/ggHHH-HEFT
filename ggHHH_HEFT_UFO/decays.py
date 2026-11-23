@@ -1,6 +1,6 @@
 # This file was automatically created by FeynRules 2.3.49
 # Mathematica version: 13.2.1 for Linux x86 (64-bit) (January 27, 2023)
-# Date: Wed 19 Aug 2026 18:25:24
+# Date: Mon 23 Nov 2026 16:42:41
 
 
 from .object_library import all_decays, Decay
@@ -10,7 +10,7 @@ from . import particles as P
 Decay_H = Decay(name = 'Decay_H',
                 particle = P.H,
                 partial_widths = {(P.t,P.t__tilde__):'((3*cttH**2*MH**2*yt**2 - 12*cttH**2*MT**2*yt**2)*cmath.sqrt(MH**4 - 4*MH**2*MT**2))/(16.*cmath.pi*abs(MH)**3)',
-                                  (P.g,P.g):'(MH**2*((aS**2*cggH**2*MH**4)/(cmath.pi**2*vev**2) + (16*aS**2*ctggH**2*MH**4)/(cmath.pi**2*vev**2)))/(32.*cmath.pi*abs(MH)**3)'})
+                                  (P.g,P.g):'(MH**2*((aS**2*cggH**2*MH**4)/(cmath.pi**2*vev**2) + (aS**2*ctggH**2*MH**4)/(cmath.pi**2*vev**2)))/(32.*cmath.pi*abs(MH)**3)'})
 
 Decay_Z = Decay(name = 'Decay_Z',
                 particle = P.Z,
