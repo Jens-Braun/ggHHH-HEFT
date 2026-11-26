@@ -1,4 +1,4 @@
-EVENTS: 10000
+EVENTS: 100000
 BEAMS: 2212
 BEAM_ENERGIES: 7000
 
@@ -13,8 +13,6 @@ EW_SCHEME: alphamZ
 WIDTH_SCHEME: Fixed
 
 SCALES: VAR{0.25*Abs2(p[2]+p[3]+p[4])}
-# MEPS:
-#   CORE_SCALE: VAR{0.5*Abs2(p[2]+p[3]+p[4])}
 
 EVENT_GENERATION_MODE: Weighted
 ME_GENERATORS:
@@ -23,7 +21,6 @@ ME_GENERATORS:
 
 PARTICLE_DATA:
   25:
-    # Stable: 1
     Width: 0
     Mass: 125
   5:
@@ -31,6 +28,7 @@ PARTICLE_DATA:
 
 HARD_DECAYS:
   Enabled: False
+  Mass_Smearing: 0
   Use_HO_SM_Widths: False
   Apply_Branching_Ratios: false
   Spin_Correlations: 0
@@ -71,18 +69,13 @@ GOSAM:
     ctggHH:  0
     ctggHHH: 0
   ParameterVariations:
-    sm: {}
-    mcfm_1: {cHHH: 0.6, cHHHH: 60}
-    mcfm_2: {cHHH: 1.2, cHHHH: -55}
-    mcfm_3: {cHHH: 6, cttHH: 0.6}
-    mcfm_4: {cHHHH: -65, cttHH: 0.4}
-    mcfm_5: {cHHH: 1.5, cttHHH: 1.5}
-    mcfm_6: {cHHHH: -25, cttHHH: -1}
-    mcfm_7: {cHHH: 1.5, cHHHH: 10, cttHHH: 1.8}
-    mcfm_8: {cHHH: 0.7, cHHHH: -60, cttHH: -1}
+    c3c4: {cHHH: 2.2, cHHHH: 7}
+    heft: {cHHH: 0.085, cHHHH: 54.95, cggH: -0.338, cggHH: 4.697, cggHHH: -1.299,
+           cttH: 0.859, cttHH: 2.742, cttHHH: 1.179}
+    c3c4c3g: {cHHH: 2.2, cHHHH: 7, cggHHH: 0.2}
 
-# VARIATIONS:
-#   - GoSam
+VARIATIONS:
+  - GoSam
     
 PROCESSES:
 - 21 21 -> 25 25 25:
