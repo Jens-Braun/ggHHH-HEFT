@@ -1,6 +1,6 @@
-RANDOM_SEED: 97462
+RANDOM_SEED: 61398
 
-EVENTS: 100000
+EVENTS: 500000
 BEAMS: 2212
 BEAM_ENERGIES: 7000
 
@@ -54,17 +54,19 @@ GOSAM:
     cttHH:  0.0
     cggH:   0.0
     cggHH:  0.0
+    ctggH:  -7
+    ctggHH: 2.3
   ParameterVariations:
     bp1: {cHHH: 3.94, cttH: 0.94, cttHH: -0.33333333, cggH: 0.5, cggHH: 0.3333333333}
-    bp2: {cHHH: 6.94, cttH: 0.61, cttHH: 0.33333333, cggH: 0.0, cggHH: -0.3333333333}
-    bp3: {cHHH: 2.21, cttH: 1.05, cttHH: -0.33333333, cggH: 0.5, cggHH: 0.5}
-    bp4: {cHHH: 2.79, cttH: 0.61, cttHH: 0.33333333, cggH: -0.5, cggHH: 0.1666666666}
+    # bp2: {cHHH: 6.94, cttH: 0.61, cttHH: 0.33333333, cggH: 0.0, cggHH: -0.3333333333}
+    # bp3: {cHHH: 2.21, cttH: 1.05, cttHH: -0.33333333, cggH: 0.5, cggHH: 0.5}
+    # bp4: {cHHH: 2.79, cttH: 0.61, cttHH: 0.33333333, cggH: -0.5, cggHH: 0.1666666666}
     bp5: {cHHH: 3.95, cttH: 1.17, cttHH: -0.33333333, cggH: 0.16666666666, cggHH: -0.5}
-    bp6: {cHHH: 5.68, cttH: 0.83, cttHH: 0.33333333, cggH: -0.5, cggHH: 0.3333333333}
+    # bp6: {cHHH: 5.68, cttH: 0.83, cttHH: 0.33333333, cggH: -0.5, cggHH: 0.3333333333}
     bp7: {cHHH: -0.1, cttH: 0.94, cttHH: 1, cggH: 0.1666666666, cggHH: 0.1666666666}
 
-VARIATIONS:
-  - GoSam
+# VARIATIONS:
+#   - GoSam
 
 PROCESSES:
 - 21 21 -> 25 25:
@@ -75,12 +77,12 @@ PROCESSES:
     Integrator: fsrchannels2
 
 SELECTORS:
-  - [PT, 25, 0.5, 10000000]
+  - [PT, 25, 1.5, 10000000]
 
 ANALYSIS: Rivet
 RIVET:
   --ignore-beams: 1
   ANALYSES:
-    - MC_FSPARTICLES
+    # - MC_FSPARTICLES
     - MC_HHJETS
     

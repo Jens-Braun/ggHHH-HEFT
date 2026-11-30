@@ -42,7 +42,7 @@ GOSAM:
   SetEWScheme: False
   Settings:
     model: "FeynRules, ../../ggHHH_HEFT_UFO"
-    filter.particles: U:0,D:0,S:0,C:0,B:0
+    filter.particles: part(1):0,part(2):0,part(3):0,part(4):0,part(5):0
     order_names: QCD,NP,QL
     enable_truncation_orders: True
     use_vertex_labels: True
@@ -90,7 +90,7 @@ ANALYSIS: Rivet
 RIVET:
   --ignore-beams: 1
   ANALYSES:
-    # - MC_ggHHH
+    - MC_ggHHH
     - MC_FSPARTICLES
     - MC_JETS
 

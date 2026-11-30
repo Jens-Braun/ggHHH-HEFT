@@ -11,8 +11,8 @@ from iminuit.typing import Model
 
 from model import N_COEFFS, model
 
-XSEC_SM = 5.08443e-05
-# XSEC_SM = 1
+XSEC_SM = 5.09366e-05
+XSEC_SM_ERR = 5.54116e-09
 
 xsecs = []
 for file in os.listdir():

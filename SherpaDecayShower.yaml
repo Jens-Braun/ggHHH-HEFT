@@ -35,7 +35,7 @@ HARD_DECAYS:
   Spin_Correlations: 0
   Channels:
     25,5,-5:    { Status: 2 }
-    
+
 GOSAM:
   IRregularisation: CDR
   BornType: LoopInduced
@@ -43,7 +43,7 @@ GOSAM:
   SetEWScheme: False
   Settings:
     model: "FeynRules, ../../ggHHH_HEFT_UFO"
-    filter.particles: U:0,D:0,S:0,C:0,B:0
+    filter.particles: part(1):0,part(2):0,part(3):0,part(4):0,part(5):0
     order_names: QCD,NP,QL
     enable_truncation_orders: True
     use_vertex_labels: True
@@ -77,7 +77,7 @@ GOSAM:
 
 VARIATIONS:
   - GoSam
-    
+
 PROCESSES:
 - 21 21 -> 25 25 25:
     ME_Generator: Amegic
